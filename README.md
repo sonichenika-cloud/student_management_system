@@ -19,4 +19,4 @@ A desktop-based management application built with Python and connected to a MySQ
 2. Create the `student_db` database and the `student` table using your MySQL Command Line.
 3. Update the database credentials (like your MySQL password) inside the code.
 4. Execute the application: `python file.py`
-5.
+  
